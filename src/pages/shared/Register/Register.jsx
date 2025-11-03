@@ -74,7 +74,6 @@ const Register = () => {
       }
 
       // Update AuthContext state directly
-      const { setUser, setIsAuthenticated } = useAuth();
       if (result.user) {
         setUser(result.user);
         setIsAuthenticated(true);
